@@ -1,0 +1,5 @@
+# Deny executing PHP/PHAR in storage directory
+<FilesMatch "\.(php|phar)$">
+  Require all denied
+</FilesMatch>
+Options -ExecCGI

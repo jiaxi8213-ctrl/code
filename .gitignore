@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHPStorm/IDE
+.idea/
+
+# Node/Composer (not used but safe)
+node_modules/
+vendor/
+
+# Uploaded files
+/storage/uploads/avatars/*
+!/storage/uploads/avatars/.gitkeep
+
+# Logs
+storage/*.log
